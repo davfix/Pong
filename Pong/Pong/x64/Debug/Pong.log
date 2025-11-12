@@ -1,0 +1,16 @@
+﻿  main.cpp
+C:\Dev\Pong\Pong\main.cpp(16,20): warning C4244: 'argumento': conversão de 'int' para 'float', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(16,17): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(16,14): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(42,24): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(43,25): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(71,30): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(71,23): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(71,20): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(71,17): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(139,18): warning C4244: 'argumento': conversão de 'float' para 'int', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(141,61): warning C4244: 'argumento': conversão de 'int' para 'float', possível perda de dados
+C:\Dev\Pong\Pong\main.cpp(146,61): warning C4244: 'argumento': conversão de 'int' para 'float', possível perda de dados
+  Pong.vcxproj -> C:\Dev\Pong\x64\Debug\Pong.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
